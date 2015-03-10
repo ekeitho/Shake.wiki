@@ -12,7 +12,7 @@ Vision
   
 Scope
 
-	All Android and iOS users
+	Currently only for Android devices
 	Events in which group separation is plausible and regrouping is an issue
   
   
